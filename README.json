@@ -1472,7 +1472,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-07-02T05:29:05Z",
-                "open_issues": 15,
+                "open_issues": 16,
                 "owner": "OpenDriveLab",
                 "repo": "ViDAR",
                 "stars": 355,
@@ -1498,10 +1498,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2024-04-12T08:22:17Z",
-                "open_issues": 27,
+                "open_issues": 29,
                 "owner": "wzzheng",
                 "repo": "OccWorld",
-                "stars": 600,
+                "stars": 601,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:11:23.391Z"
@@ -2220,10 +2220,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2024-04-12T08:22:17Z",
-                "open_issues": 27,
+                "open_issues": 29,
                 "owner": "wzzheng",
                 "repo": "OccWorld",
-                "stars": 600,
+                "stars": 601,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:11:23.391Z"
@@ -2467,7 +2467,7 @@
                 "open_issues": 5,
                 "owner": "xiaomi-research",
                 "repo": "onevl",
-                "stars": 482,
+                "stars": 483,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:11:23.391Z"
@@ -2482,7 +2482,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:42:15.748Z",
+    "last_updated": "2026-11-28T22:59:08.241Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌐 Forging Spatial Intelligence: A Roadmap of Multi-Modal Data Pre-Training for Autonomous Systems",
