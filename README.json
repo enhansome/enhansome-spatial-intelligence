@@ -67,10 +67,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2023-09-24T06:42:49Z",
-                "open_issues": 51,
+                "open_issues": 52,
                 "owner": "VisDrone",
                 "repo": "VisDrone-Dataset",
-                "stars": 2667,
+                "stars": 2668,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:11:23.391Z"
@@ -2244,7 +2244,7 @@
                 "open_issues": 14,
                 "owner": "OpenDriveLab",
                 "repo": "DriveAGI",
-                "stars": 811,
+                "stars": 812,
                 "topics": [
                   "autonomous-driving",
                   "embodied-ai",
@@ -2482,7 +2482,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:55:29.386Z",
+    "last_updated": "2026-12-02T14:38:09.182Z",
     "original_repository_info": {
       "archived": false,
       "description": "🌐 Forging Spatial Intelligence: A Roadmap of Multi-Modal Data Pre-Training for Autonomous Systems",
